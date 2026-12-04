@@ -1,3 +1,3 @@
 def call(){
-  echo "Hello Dosto mja aa rha h"
+  echo "Hello Dosto mja aa rha h."
 }
