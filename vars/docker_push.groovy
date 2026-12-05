@@ -21,6 +21,7 @@ def call(String Project, String ImageTag, String dockerhubuser) {
             echo "$dockerHubPass" | docker login -u "$dockerHubUser" --password-stdin
         '''
 
-        sh "docker push ${dockerhubuser}/${Project}:${ImageTag}"
+        // sh "docker push ${dockerhubuser}/${Project}:${ImageTag}"
+        sh "docker push bansal90/${Project}:${ImageTag}"
     }
 }
